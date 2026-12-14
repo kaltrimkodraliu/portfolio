@@ -1,11 +1,11 @@
-export default function NotFound() {
-  const home = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/`;
+import Link from "next/link";
 
+export default function NotFound() {
   return (
     <main className="not-found">
       <h1>Page not found</h1>
       <p>
-        <a href={home}>Back to the portfolio</a>
+        <Link href="/">Back to the portfolio</Link>
       </p>
     </main>
   );

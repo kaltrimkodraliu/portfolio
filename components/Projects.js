@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { projects } from "../lib/site";
 
 function onMove(event) {
@@ -41,13 +42,12 @@ export default function Projects() {
               rel="noopener noreferrer"
               aria-label={`Visit ${project.title}`}
             >
-              <img
+              <Image
                 src={project.image}
                 alt={project.imageAlt}
-                width="1200"
-                height="750"
-                loading="lazy"
-                decoding="async"
+                width={1200}
+                height={750}
+                unoptimized
               />
             </a>
             <div className="project-body">

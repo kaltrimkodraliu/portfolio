@@ -13,7 +13,7 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
-const assetPrefix = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const assetPrefix = process.env.NEXT_PUBLIC_BASE_PATH || "/portfolio";
 
 export const metadata = {
   metadataBase: new URL("https://kaltrimkodraliu.github.io/portfolio/"),
