@@ -81,7 +81,7 @@ const personSchema = {
   telephone: "+38348624785",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Podujevë",
+    addressLocality: "Prishtinë",
     addressCountry: "XK",
   },
   sameAs: [

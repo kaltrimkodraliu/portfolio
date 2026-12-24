@@ -75,7 +75,7 @@ export default function Contact() {
   return (
     <section className="section" id="contact" aria-labelledby="contact-title">
       <div className="section-heading" data-reveal>
-        <p className="eyebrow">04 — Contact</p>
+        <p className="eyebrow">Contact</p>
         <h2 id="contact-title">Let&apos;s build something clear and useful.</h2>
         <p className="section-lead">For a project, a collaboration, or a question, send a message or call.</p>
       </div>

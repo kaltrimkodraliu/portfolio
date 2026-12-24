@@ -22,7 +22,7 @@ export default function Projects() {
   return (
     <section className="section" id="projects" aria-labelledby="projects-title">
       <div className="section-heading" data-reveal>
-        <p className="eyebrow">03 — Projects</p>
+        <p className="eyebrow">Projects</p>
         <h2 id="projects-title">Selected work.</h2>
         <p className="section-lead">Three projects, with previews, technologies, and direct links.</p>
       </div>
@@ -51,7 +51,6 @@ export default function Projects() {
               />
             </a>
             <div className="project-body">
-              <p className="project-index">{project.index}</p>
               <p className="project-url">{project.urlLabel}</p>
               <h3>{project.title}</h3>
               {project.id === "shija" ? (

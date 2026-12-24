@@ -60,9 +60,9 @@ export default function Hero() {
               <span />
             </div>
             <ul className="stage-list">
-              <li>React interfaces</li>
-              <li>TypeScript systems</li>
-              <li>Product delivery</li>
+              <li>Lead management</li>
+              <li>Projects and opportunities</li>
+              <li>Estimations</li>
             </ul>
           </div>
         </aside>

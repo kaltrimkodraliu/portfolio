@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section className="section" id="about" aria-labelledby="about-title">
       <div className="section-heading" data-reveal>
-        <p className="eyebrow">01 — About</p>
+        <p className="eyebrow">About</p>
         <h2 id="about-title">A frontend developer who ships complete products.</h2>
       </div>
       <div className="about-grid">
@@ -28,6 +28,7 @@ export default function About() {
               <p className="timeline-period">{item.period}</p>
               <h3>{item.title}</h3>
               <p>{item.place}</p>
+              {item.summary ? <p className="timeline-summary">{item.summary}</p> : null}
             </li>
           ))}
         </ol>
