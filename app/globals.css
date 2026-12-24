@@ -608,7 +608,6 @@ main,
 }
 
 .timeline p,
-.project-body > p:not(.project-kicker):not(.project-url),
 .site-footer p {
   color: var(--muted);
 }
@@ -666,19 +665,10 @@ main,
 
 .project-card {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  align-items: stretch;
+  grid-template-columns: 1fr;
   overflow: hidden;
   min-width: 0;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.project-card:nth-child(even) {
-  grid-template-columns: 0.9fr 1.1fr;
-}
-
-.project-card:nth-child(even) .project-media {
-  order: 2;
 }
 
 .project-card:hover {
@@ -687,8 +677,7 @@ main,
 }
 
 .project-media {
-  display: grid;
-  align-content: center;
+  display: block;
   min-width: 0;
   max-width: 100%;
   background: var(--bg-soft);
@@ -705,13 +694,20 @@ main,
 }
 
 .project-card:hover .project-media img {
-  transform: scale(1.05);
+  transform: scale(1.03);
 }
 
 .project-body {
-  padding: 36px;
-  display: flex;
-  flex-direction: column;
+  padding: 32px 36px 36px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 28px 40px;
+  align-items: start;
+}
+
+.project-copy,
+.project-side {
+  min-width: 0;
 }
 
 .project-kicker {
@@ -736,13 +732,14 @@ main,
   margin-top: 8px;
 }
 
-.project-body > p:not(.project-kicker):not(.project-url) {
+.project-copy > p:not(.project-kicker):not(.project-url) {
   margin-top: 12px;
+  color: var(--muted);
 }
 
 .project-highlights {
   list-style: none;
-  margin: 18px 0 0;
+  margin: 0;
   padding: 0;
   display: grid;
   gap: 8px;
@@ -767,8 +764,8 @@ main,
 }
 
 .project-actions {
-  margin-top: auto;
-  padding-top: 22px;
+  margin-top: 24px;
+  padding-top: 0;
 }
 
 .contact-details {
@@ -959,14 +956,9 @@ main,
   .hero,
   .about-grid,
   .contact-grid,
-  .project-card,
-  .project-card:nth-child(even),
+  .project-body,
   .footer-inner {
     grid-template-columns: 1fr;
-  }
-
-  .project-card:nth-child(even) .project-media {
-    order: 0;
   }
 
   .hero {
@@ -1020,11 +1012,12 @@ main,
     padding: 12px 8px;
   }
 
+  .project-body {
+    padding: 24px 22px 26px;
+  }
+
   .project-media {
     width: 100%;
-    min-height: 0;
-    height: auto;
-    aspect-ratio: 16 / 10;
   }
 
   .contact-row {

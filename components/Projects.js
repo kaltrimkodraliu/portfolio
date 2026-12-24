@@ -30,33 +30,37 @@ export default function Projects() {
               />
             </a>
             <div className="project-body">
-              <p className="project-kicker">{project.role}</p>
-              <p className="project-url">{project.urlLabel}</p>
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-              <ul className="project-highlights">
-                {project.highlights.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-              <ul className="tag-list" aria-label={`Technologies used in ${project.title}`}>
-                {project.tags.map((tag) => (
-                  <li key={tag}>{tag}</li>
-                ))}
-              </ul>
-              <div className="project-actions">
-                <a className="button button-primary" href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                  Visit site
-                </a>
-                <a
-                  className="button button-ghost"
-                  href={project.codeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Open GitHub for ${project.title}`}
-                >
-                  GitHub
-                </a>
+              <div className="project-copy">
+                <p className="project-kicker">{project.role}</p>
+                <p className="project-url">{project.urlLabel}</p>
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+                <div className="project-actions">
+                  <a className="button button-primary" href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                    Visit site
+                  </a>
+                  <a
+                    className="button button-ghost"
+                    href={project.codeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open GitHub for ${project.title}`}
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+              <div className="project-side">
+                <ul className="project-highlights">
+                  {project.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+                <ul className="tag-list" aria-label={`Technologies used in ${project.title}`}>
+                  {project.tags.map((tag) => (
+                    <li key={tag}>{tag}</li>
+                  ))}
+                </ul>
               </div>
             </div>
           </article>
