@@ -16,9 +16,9 @@ const fraunces = Fraunces({
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Kaltrim Kodraliu — Web Developer",
+  title: "Kaltrim Kodraliu — Frontend and Full Stack Developer",
   description:
-    "Portfolio of Kaltrim Kodraliu, Frontend and Full-Stack Web Developer. Projects, skills, and contact: +383 48 624785.",
+    "Kaltrim Kodraliu, Frontend and Full Stack Developer in Prishtinë, Kosovo. View selected products, skills, and contact details.",
   authors: [{ name: "Kaltrim Kodraliu" }],
   alternates: {
     canonical: siteUrl,
@@ -26,16 +26,17 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Kaltrim Kodraliu — Web Developer",
-    description: "Personal portfolio of Kaltrim Kodraliu. View projects, skills, and contact options.",
+    title: "Kaltrim Kodraliu — Frontend and Full Stack Developer",
+    description:
+      "Frontend and Full Stack Developer in Prishtinë, Kosovo. View selected products, skills, and contact details.",
     url: siteUrl,
     siteName: "Kaltrim Kodraliu",
     images: ["/og-image.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kaltrim Kodraliu — Web Developer",
-    description: "Personal portfolio of Kaltrim Kodraliu, Web Developer.",
+    title: "Kaltrim Kodraliu — Frontend and Full Stack Developer",
+    description: "Kaltrim Kodraliu, Frontend and Full Stack Developer in Prishtinë, Kosovo.",
     images: ["/og-image.png"],
   },
   icons: {
@@ -75,7 +76,7 @@ const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Kaltrim Kodraliu",
-  jobTitle: "Frontend & Full-Stack Web Developer",
+  jobTitle: "Frontend and Full Stack Developer",
   url: siteUrl,
   email: "mailto:kodraliukaltrim@gmail.com",
   telephone: "+38348624785",

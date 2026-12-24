@@ -5,7 +5,7 @@ export default function NotFound() {
     <main className="not-found">
       <h1>Page not found</h1>
       <p>
-        <Link href="/">Back to the portfolio</Link>
+        <Link href="/">Back to the site</Link>
       </p>
     </main>
   );

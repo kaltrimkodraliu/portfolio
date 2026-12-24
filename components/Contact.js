@@ -10,13 +10,13 @@ const initialValues = { name: "", email: "", message: "" };
 function validate(values) {
   const errors = {};
   if (values.name.trim().length < 2) {
-    errors.name = "Enter your name, at least 2 characters.";
+    errors.name = "Please enter your name, using at least 2 characters.";
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
-    errors.email = "Enter a valid email address.";
+    errors.email = "Please enter a valid email address.";
   }
   if (values.message.trim().length < 10) {
-    errors.message = "The message must be at least 10 characters.";
+    errors.message = "Please write a message of at least 10 characters.";
   }
   return errors;
 }
@@ -32,7 +32,7 @@ export default function Contact() {
   };
 
   const mailtoHref = () => {
-    const subject = encodeURIComponent(`Message from ${values.name || "portfolio"}`);
+    const subject = encodeURIComponent(`Message from ${values.name || "the site"}`);
     const body = encodeURIComponent(`${values.message}\n\n${values.name}\n${values.email}`);
     return `mailto:${person.email}?subject=${subject}&body=${body}`;
   };
@@ -77,7 +77,7 @@ export default function Contact() {
       <div className="section-heading" data-reveal>
         <p className="eyebrow">Contact</p>
         <h2 id="contact-title">Let&apos;s build something clear and useful.</h2>
-        <p className="section-lead">For a project, a collaboration, or a question, send a message or call.</p>
+        <p className="section-lead">Send a message or call to talk about a product, a collaboration, or a question.</p>
       </div>
 
       <div className="contact-grid">

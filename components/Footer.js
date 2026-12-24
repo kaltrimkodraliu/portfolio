@@ -11,7 +11,9 @@ export default function Footer() {
             </span>
             <span className="logo-text">Kaltrim Kodraliu</span>
           </a>
-          <p>Frontend & Full-Stack Web Developer · {person.location}</p>
+          <p>
+            {person.role} · {person.location}
+          </p>
         </div>
         <div className="footer-contact">
           <a href={person.phoneHref}>{person.phoneDisplay}</a>

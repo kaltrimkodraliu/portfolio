@@ -5,7 +5,8 @@ export default function Skills() {
     <section className="section" id="skills" aria-labelledby="skills-title">
       <div className="section-heading" data-reveal>
         <p className="eyebrow">Skills</p>
-        <h2 id="skills-title">Tools I use to build and ship.</h2>
+        <h2 id="skills-title">The stack behind the products.</h2>
+        <p className="section-lead">Interfaces, application state, APIs, databases, and the tools used to ship products.</p>
       </div>
       <div className="skills-grid">
         {skills.map((group, index) => (

@@ -1,40 +1,19 @@
-"use client";
-
 import Image from "next/image";
 import { projects } from "../lib/site";
-
-function onMove(event) {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const card = event.currentTarget;
-  const rect = card.getBoundingClientRect();
-  const x = (event.clientX - rect.left) / rect.width - 0.5;
-  const y = (event.clientY - rect.top) / rect.height - 0.5;
-  card.style.setProperty("--tilt-x", `${(-y * 4).toFixed(2)}deg`);
-  card.style.setProperty("--tilt-y", `${(x * 5).toFixed(2)}deg`);
-}
-
-function onLeave(event) {
-  event.currentTarget.style.setProperty("--tilt-x", "0deg");
-  event.currentTarget.style.setProperty("--tilt-y", "0deg");
-}
 
 export default function Projects() {
   return (
     <section className="section" id="projects" aria-labelledby="projects-title">
       <div className="section-heading" data-reveal>
-        <p className="eyebrow">Projects</p>
-        <h2 id="projects-title">Selected work.</h2>
-        <p className="section-lead">Three projects, with previews, technologies, and direct links.</p>
+        <p className="eyebrow">Work</p>
+        <h2 id="projects-title">Live products.</h2>
+        <p className="section-lead">
+          Two products in production: a full-stack ordering platform and a no-code SaaS builder.
+        </p>
       </div>
       <div className="projects-grid">
         {projects.map((project) => (
-          <article
-            className="project-card"
-            key={project.id}
-            data-reveal
-            onPointerMove={onMove}
-            onPointerLeave={onLeave}
-          >
+          <article className="project-card" key={project.id} data-reveal>
             <a
               className="project-media"
               href={project.liveUrl}
@@ -51,16 +30,15 @@ export default function Projects() {
               />
             </a>
             <div className="project-body">
+              <p className="project-kicker">{project.role}</p>
               <p className="project-url">{project.urlLabel}</p>
               <h3>{project.title}</h3>
-              {project.id === "shija" ? (
-                <>
-                  {/* TODO: confirm the description */}
-                  <p>{project.description}</p>
-                </>
-              ) : (
-                <p>{project.description}</p>
-              )}
+              <p>{project.description}</p>
+              <ul className="project-highlights">
+                {project.highlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
               <ul className="tag-list" aria-label={`Technologies used in ${project.title}`}>
                 {project.tags.map((tag) => (
                   <li key={tag}>{tag}</li>
@@ -75,9 +53,9 @@ export default function Projects() {
                   href={project.codeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`View code for ${project.title}: ${project.codeNote}`}
+                  aria-label={`Open GitHub for ${project.title}`}
                 >
-                  View code
+                  GitHub
                 </a>
               </div>
             </div>
