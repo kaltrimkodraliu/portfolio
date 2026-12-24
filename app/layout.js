@@ -1,4 +1,5 @@
 import { Fraunces, Manrope } from "next/font/google";
+import { siteUrl } from "../lib/site";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -13,40 +14,38 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
-const assetPrefix = process.env.NEXT_PUBLIC_BASE_PATH || "/portfolio";
-
 export const metadata = {
-  metadataBase: new URL("https://kaltrimkodraliu.github.io/portfolio/"),
+  metadataBase: new URL(siteUrl),
   title: "Kaltrim Kodraliu — Web Developer",
   description:
     "Portfolio of Kaltrim Kodraliu, Frontend and Full-Stack Web Developer. Projects, skills, and contact: +383 48 624785.",
   authors: [{ name: "Kaltrim Kodraliu" }],
   alternates: {
-    canonical: "https://kaltrimkodraliu.github.io/portfolio/",
+    canonical: siteUrl,
   },
   openGraph: {
     type: "website",
     locale: "en_US",
     title: "Kaltrim Kodraliu — Web Developer",
     description: "Personal portfolio of Kaltrim Kodraliu. View projects, skills, and contact options.",
-    url: "https://kaltrimkodraliu.github.io/portfolio/",
+    url: siteUrl,
     siteName: "Kaltrim Kodraliu",
-    images: ["https://kaltrimkodraliu.github.io/portfolio/og-image.png"],
+    images: ["/og-image.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Kaltrim Kodraliu — Web Developer",
     description: "Personal portfolio of Kaltrim Kodraliu, Web Developer.",
-    images: ["https://kaltrimkodraliu.github.io/portfolio/og-image.png"],
+    images: ["/og-image.png"],
   },
   icons: {
     icon: [
-      { url: `${assetPrefix}/favicon.svg`, type: "image/svg+xml" },
-      { url: `${assetPrefix}/favicon-32.png`, sizes: "32x32", type: "image/png" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
     ],
-    apple: `${assetPrefix}/apple-touch-icon.png`,
+    apple: "/apple-touch-icon.png",
   },
-  manifest: `${assetPrefix}/manifest.json`,
+  manifest: "/manifest.json",
 };
 
 export const viewport = {
@@ -77,7 +76,7 @@ const personSchema = {
   "@type": "Person",
   name: "Kaltrim Kodraliu",
   jobTitle: "Frontend & Full-Stack Web Developer",
-  url: "https://kaltrimkodraliu.github.io/portfolio/",
+  url: siteUrl,
   email: "mailto:kodraliukaltrim@gmail.com",
   telephone: "+38348624785",
   address: {
