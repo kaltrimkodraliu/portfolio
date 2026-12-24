@@ -606,11 +606,6 @@ main,
   color: var(--muted);
 }
 
-.timeline-summary {
-  margin-top: 8px;
-  font-size: 0.95rem;
-}
-
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

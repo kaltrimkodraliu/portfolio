@@ -28,7 +28,6 @@ export default function About() {
               <p className="timeline-period">{item.period}</p>
               <h3>{item.title}</h3>
               <p>{item.place}</p>
-              {item.summary ? <p className="timeline-summary">{item.summary}</p> : null}
             </li>
           ))}
         </ol>
